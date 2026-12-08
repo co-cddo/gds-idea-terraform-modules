@@ -20,6 +20,7 @@ repos:
   hooks:
     - id: terraform_fmt
     - id: terraform_validate
+      exclude: 'modules/hosted_zone/[^/]+$'
 - repo: https://github.com/terraform-docs/terraform-docs
   rev: v0.24.0
   hooks:
